@@ -1,0 +1,6 @@
+chromadb
+requests
+rich
+fastapi
+pydantic
+uvicorn
